@@ -245,5 +245,6 @@ def update_app(recalc_clicks, show_clicks, close_clicks, modal_close_clicks, sta
 
 
 # --------- 8) Ejecutar ----------
-if __name__ == "__main__":
-    app.run(debug=True, host="127.0.0.1", port=8080)
+if __name__ == '__main__':
+    port = int(os.environ.get("PORT", 8050))
+    app.run_server(host='0.0.0.0', port=port, debug=False)
